@@ -4,7 +4,7 @@ Personal Portofolio for gcp-devops-portfolio
 Terraform & Infrastructure as Code (IaC)
 
 Infrastructure as Code (IaC)
-Managing and provisioning servers, databases, and networks through configuration files instead of manual setup in a cloud console. Because infrastructure is written as code, it can be version-controlled in Git, reviewed through pull requests, and reused to spin up identical environments (dev, staging, prod) without configuration drift.
+Managing and provisioning servers, databases, and networks through configuration files instead of manual setup in a cloud console. Because infrastructure is written as code, it can be version-controlled in Git, reviewed through pull requests, and reused to spin up identical environments (dev, sit, UAT) without configuration drift.
 
 Provider
 A plugin that allows Terraform to communicate with a specific cloud platform or service API (such as GCP, AWS, Azure, or GitHub). It translates Terraform configuration syntax into real API calls for the target platform.
