@@ -69,7 +69,10 @@ resource "google_compute_region_instance_group_manager" "web" {
   name               = "web-mig"
   region             = "us-central1"
   base_instance_name = "web"
-
+  named_port {
+    name = "http"
+    port = 80
+  }
   version {
     instance_template = google_compute_instance_template.web.id
   }
